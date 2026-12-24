@@ -1,0 +1,6 @@
+{
+  "name": "Кофейный сомелье",
+  "description": "Интеллектуальный AI-консультант демонстрационного интернет-магазина свежеобжаренного кофе и оборудования",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
